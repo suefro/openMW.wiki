@@ -1,6 +1,6 @@
 # Power wiring
 * use current microwave wirings from manufacturer
-* beware on switch wiring (some are normaly open [NO] and some Normaly Close [NC])
+* beware on switch wiring (some are normaly open [NO] and some normaly close [NC])
 
 ![power wiring diagram](https://github.com/suefro/openMW/blob/master/wiring%20diagram/power_wiring_MW.png)
 
